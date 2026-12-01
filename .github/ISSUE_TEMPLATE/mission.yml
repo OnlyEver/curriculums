@@ -8,9 +8,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        **Assign this Mission to exactly one person** (Assignees, right-hand sidebar). There is no
-        default: every sub-issue cut from it inherits that one assignee, so an unowned Mission
-        propagates an unowned stream.
+        **Assign this Mission to exactly one person** (Assignees, right-hand sidebar): Hari
+        (`puzhu`) by default. The form does not fill it in for you. Every sub-issue cut from it
+        inherits that one assignee, so an unowned Mission propagates an unowned stream.
   - type: markdown
     attributes:
       value: |
